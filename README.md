@@ -92,3 +92,6 @@ Hello! JWT Authentication Successful
 This project demonstrates secure authentication using JWT in a Spring Boot application.
 
 ![WorkingScreenchot](JWT1.png)
+![alt text](<Screenshot (208).png>)
+![alt text](<Screenshot (206).png>)
+![alt text](<Screenshot (207).png>)
