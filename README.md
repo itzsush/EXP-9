@@ -93,5 +93,5 @@ This project demonstrates secure authentication using JWT in a Spring Boot appli
 
 ![WorkingScreenchot](JWT1.png)
 ![alt text](<Screenshot (208).png>)
-![alt text](<Screenshot (206).png>)
+![alt text](<Screenshot 2026-04-03 140337.png>)
 ![alt text](<Screenshot (207).png>)
